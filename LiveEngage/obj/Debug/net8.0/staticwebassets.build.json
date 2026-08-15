@@ -1,0 +1,77 @@
+{
+  "Version": 1,
+  "Hash": "LR8DmLVIl14EvgL2EguiD7RXrtLip60E4/8H1e9zi4U=",
+  "Source": "LiveEngage",
+  "BasePath": "_content/LiveEngage",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "LiveEngage\\wwwroot",
+      "Source": "LiveEngage",
+      "ContentRoot": "D:\\LiveEngage\\LiveEngage\\wwwroot\\",
+      "BasePath": "_content/LiveEngage",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "D:\\LiveEngage\\LiveEngage\\wwwroot\\app.js",
+      "SourceId": "LiveEngage",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\LiveEngage\\LiveEngage\\wwwroot\\",
+      "BasePath": "_content/LiveEngage",
+      "RelativePath": "app.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\app.js"
+    },
+    {
+      "Identity": "D:\\LiveEngage\\LiveEngage\\wwwroot\\index.html",
+      "SourceId": "LiveEngage",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\LiveEngage\\LiveEngage\\wwwroot\\",
+      "BasePath": "_content/LiveEngage",
+      "RelativePath": "index.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\index.html"
+    },
+    {
+      "Identity": "D:\\LiveEngage\\LiveEngage\\wwwroot\\style.css",
+      "SourceId": "LiveEngage",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\LiveEngage\\LiveEngage\\wwwroot\\",
+      "BasePath": "_content/LiveEngage",
+      "RelativePath": "style.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\style.css"
+    }
+  ]
+}

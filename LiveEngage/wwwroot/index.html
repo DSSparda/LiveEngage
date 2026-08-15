@@ -1,0 +1,64 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>LiveEngage</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="container">
+    <h1>🎓 LiveEngage</h1>
+    <div id="auth-section">
+        <div id="login-form">
+            <h2>Login</h2>
+            <input type="text" id="login-username" placeholder="Username" />
+            <input type="password" id="login-password" placeholder="Password" />
+            <button id="login-btn">Login</button>
+            <p>Don't have an account? <a href="#" id="show-register">Register</a></p>
+        </div>
+        <div id="register-form" style="display:none">
+            <h2>Register</h2>
+            <input type="text" id="reg-username" placeholder="Username" />
+            <input type="email" id="reg-email" placeholder="Email" />
+            <input type="password" id="reg-password" placeholder="Password" />
+            <select id="reg-role">
+                <option value="Student">Student</option>
+                <option value="Instructor">Instructor</option>
+            </select>
+            <button id="register-btn">Register</button>
+            <p>Already have an account? <a href="#" id="show-login">Login</a></p>
+        </div>
+    </div>
+
+    <div id="dashboard" style="display:none">
+        <h2>Welcome, <span id="user-name"></span> (<span id="user-role"></span>)</h2>
+        <button id="logout-btn">Logout</button>
+        <hr />
+
+        <div id="instructor-area" style="display:none">
+            <h3>Create a Session</h3>
+            <input type="text" id="session-title" placeholder="Session title" />
+            <button id="create-session-btn">Create Session</button>
+            <div id="new-session-info"></div>
+        </div>
+
+        <div id="student-area">
+            <h3>Join a Session</h3>
+            <input type="text" id="join-code" placeholder="Enter 6-digit code" />
+            <button id="join-session-btn">Join</button>
+            <div id="session-data"></div>
+        </div>
+
+        <div id="questions-area" style="display:none">
+            <h3>Questions</h3>
+            <textarea id="question-content" placeholder="Ask a question..."></textarea>
+            <label><input type="checkbox" id="anon-check" checked /> Ask anonymously</label>
+            <button id="post-question-btn">Post</button>
+            <ul id="question-list"></ul>
+        </div>
+    </div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

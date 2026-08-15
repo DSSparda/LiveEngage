@@ -1,0 +1,33 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\LiveEngage\\LiveEngage\\wwwroot\\app.js",
+      "PackagePath": "staticwebassets\\app.js"
+    },
+    {
+      "Id": "D:\\LiveEngage\\LiveEngage\\wwwroot\\index.html",
+      "PackagePath": "staticwebassets\\index.html"
+    },
+    {
+      "Id": "D:\\LiveEngage\\LiveEngage\\wwwroot\\style.css",
+      "PackagePath": "staticwebassets\\style.css"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.LiveEngage.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.LiveEngage.props",
+      "PackagePath": "build\\LiveEngage.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.LiveEngage.props",
+      "PackagePath": "buildMultiTargeting\\LiveEngage.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.LiveEngage.props",
+      "PackagePath": "buildTransitive\\LiveEngage.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
