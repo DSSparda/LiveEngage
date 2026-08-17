@@ -82,7 +82,7 @@ if (app.Environment.IsDevelopment())
     app.UseSwaggerUI();
 }
 
-// 6.  USE CORS (FIX 1 - must be in this order)
+// 6.  USE CORS 
 app.UseCors("AllowAll");
 
 // 7. Serve static files from wwwroot

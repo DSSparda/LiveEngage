@@ -107,7 +107,6 @@ window.onload = () => {
     const saved = localStorage.getItem('token');
     if (saved) {
         token = saved;
-        // Decode JWT to get user info (simplified)
         try {
             const payload = JSON.parse(atob(token.split('.')[1]));
             currentUser = { username: payload.unique_name, role: payload.role };
@@ -144,24 +143,48 @@ document.getElementById('create-session-btn').addEventListener('click', async ()
     }
 });
 
-// Join Session (Student)
 let currentSessionId = null;
+
 document.getElementById('join-session-btn').addEventListener('click', async () => {
-    const code = document.getElementById('join-code').value.trim();
+    const codeInput = document.getElementById('join-code');
+    const code = codeInput.value.trim();
+
+    console.log('Joining with code:', code);
+
+    if (!code || code.length !== 6) {
+        alert('Please enter a valid 6-digit session code.');
+        return;
+    }
+
     try {
-        const res = await fetch(`${API_BASE}/api/sessions/join/${code}`);
+        const url = `${API_BASE}/api/sessions/join/${code}`;
+        console.log('Full URL:', url);
+
+        const res = await fetch(url, {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json'
+            }
+        });
+
+        console.log('Response status:', res.status);
+
         if (res.ok) {
             const data = await res.json();
+            console.log('Session data:', data);
+
             currentSessionId = data.id;
             sessionDataDiv.innerHTML = `<p>Joined: <strong>${data.title}</strong> (ID: ${data.id})</p>`;
             questionsArea.style.display = 'block';
             loadQuestions();
         } else {
-            alert('Invalid session code.');
+            const error = await res.text();
+            console.error('Error:', error);
+            alert('Invalid session code. Please check and try again.');
         }
     } catch (error) {
         console.error('Join session error:', error);
-        alert('Failed to join session.');
+        alert('Failed to join session. Check console for details.');
     }
 });
 
@@ -208,7 +231,6 @@ async function loadQuestions() {
                 </li>
             `).join('');
 
-            // Attach upvote listeners
             document.querySelectorAll('.upvote-btn').forEach(btn => {
                 btn.addEventListener('click', async () => {
                     const id = btn.dataset.id;
@@ -229,7 +251,7 @@ async function loadQuestions() {
     }
 }
 
-// Refresh questions every 10 seconds (AJAX polling)
+// Refresh questions every 10 seconds
 setInterval(() => {
     if (currentSessionId) loadQuestions();
 }, 10000);
