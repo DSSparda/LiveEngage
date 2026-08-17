@@ -61,7 +61,7 @@ builder.Services.AddSwaggerGen(c =>
     });
 });
 
-// 5. 🔥 ADD CORS (FIX 1)
+// 5. ADD CORS 
 builder.Services.AddCors(options =>
 {
     options.AddPolicy("AllowAll",
