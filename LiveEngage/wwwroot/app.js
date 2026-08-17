@@ -134,7 +134,7 @@ document.getElementById('create-session-btn').addEventListener('click', async ()
         if (res.ok) {
             const data = await res.json();
             document.getElementById('new-session-info').innerHTML =
-                `<p>✅ Session created! Code: <strong>${data.accessCode}</strong></p>`;
+                `<p>Session created! Code: <strong>${data.accessCode}</strong></p>`;
         } else {
             alert('Failed to create session.');
         }
@@ -202,8 +202,8 @@ async function loadQuestions() {
             questionList.innerHTML = qs.map(q => `
                 <li>
                     <strong>${q.isAnonymous ? 'Anonymous' : 'User'}</strong>: ${q.content}
-                    <span class="badge">👍 ${q.upvotes}</span>
-                    ${q.isAnswered ? '✅ Answered' : ''}
+                    <span class="badge">${q.upvotes}</span>
+                    ${q.isAnswered ? 'Answered' : ''}
                     ${!q.isAnswered ? `<button class="upvote-btn" data-id="${q.id}">Upvote</button>` : ''}
                 </li>
             `).join('');
